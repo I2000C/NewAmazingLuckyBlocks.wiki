@@ -15,7 +15,9 @@ Reloads the config and the language files
 Opens the GiveMenu to give wands and objects to players
 
 ### /alb give wands [player] [amount]
-Gives every wand to the player `player` with `amount` units of each one. If the player argument is not specified, the target player will be the player that executes the command. If the amount argument is not specified, an amount of 1 will be selected.
+Gives every wand to the player `player` with `amount` units of each one.
+<br>If the player argument is not specified, the target player will be the player that executes the command.
+<br>If the amount argument is not specified, an amount of 1 will be selected.
 
 ### /alb give objects [player] [amount]
 Same as the previous command, but with every object.
@@ -39,6 +41,17 @@ Shows a list with the current enabled/disabled worlds.
 
 ### /alb worlds set \<world\> \<state\>
 Sets the state of the world `world` to `state`. Valid states are `enabled` and `disabled`
+
+## /alb loadSchematic \<name\>
+Loads the schematic file `name` from the schematics folder of NewAmazingLuckyBlocks into your clipboard.
+<br>You need to have installed [WorldEdit](https://dev.bukkit.org/projects/worldedit) in order to use this command.
+
+## /alb saveSchematic \<name\>
+Saves your clipboard into the schematic file `name` that will be saved in the schematics folder of NewAmazingLuckyBlocks.
+<br>You need to have installed [WorldEdit](https://dev.bukkit.org/projects/worldedit) in order to use this command.
+
+## /alb removeSchematic \<name\>
+Removes the schematic file `name` from the schematic folder of NewAmazingLuckyBlocks.
 
 # Permissions
 Every permission in NewAmazingLuckyBlocks starts with `amazinglb`. However, you can modify all of them.
