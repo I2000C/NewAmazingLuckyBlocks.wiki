@@ -42,6 +42,13 @@ Shows a list with the current enabled/disabled worlds.
 ### /alb worlds set \<world\> \<state\>
 Sets the state of the world `world` to `state`. Valid states are `enabled` and `disabled`
 
+## /alb clear
+Removes all placed LuckyBlocks.
+Note that this cannot remove LuckyBlocks placed with old versions of the plugin (< 3.0.0_34) or with other LuckyBlock plugins.
+
+### /alb clear \<world\>
+Removes all placed LuckyBlocks in the world `world`.
+
 ## /alb loadSchematic \<name\>
 Loads the schematic file `name` from the schematics folder of NewAmazingLuckyBlocks into your clipboard.
 <br>You need to have installed [WorldEdit](https://dev.bukkit.org/projects/worldedit) in order to use this command.
