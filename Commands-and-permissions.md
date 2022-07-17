@@ -1,7 +1,39 @@
-## Commands
+# Commands
+Here you will find every NewAmazingluckyBlocks command with its usage.
+Every command can be used with `/alb` or `/nalb`. In this wiki section `/alb` will be used.
+
+## /alb
+Shows plugin info (including plugin version)
+
+## /alb help <page>
+Shows the plugin help page `page` (`page` is a number)
+
+## /alb reload
+Reloads the config and the language files
+
+## /alb give
+Opens the GiveMenu to give wands and objects to players
+
+### /alb give wands [player] [amount]
+Gives every wand to the player `player` with `amount` units of each one. If the player argument is not specified, the target player will be the player that executes the command. If the amount argument is not specified, an amount of 1 will be selected.
+
+### /alb give objects [player] [amount]
+Same as the previous command, but with every object.
+
+### /alb give luckyblocks [player] [amount]
+Same as the previous command, but with every LuckyBlockType.
+
+### /alb give luckytool [player] [amount]
+Same as the previous command, but with the LuckyTool.
+
+## /alb give <item_name> [player] [amount]
+Same as the previous command, but with the item `item_name`.
+This `item_name` can be any wand, object or LuckyBlockType.
+For example: `/alb give hook_bow 5` gives you 5 hook bows
 
 
-## Permissions
+
+# Permissions
 Every permission in NewAmazingLuckyBlocks starts with `amazinglb`. However, you can modify all of them.
 
 Permission list:
