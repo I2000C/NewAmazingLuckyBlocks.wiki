@@ -14,7 +14,7 @@ Reloads the config and the language files
 ## /alb give
 Opens the GiveMenu to give wands and objects to players
 
-### /alb give wands [player] [amount]
+## /alb give wands [player] [amount]
 Gives every wand to the player `player` with `amount` units of each one. If the player argument is not specified, the target player will be the player that executes the command. If the amount argument is not specified, an amount of 1 will be selected.
 
 ### /alb give objects [player] [amount]
