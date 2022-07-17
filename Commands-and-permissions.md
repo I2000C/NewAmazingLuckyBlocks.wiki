@@ -53,6 +53,33 @@ Saves your clipboard into the schematic file `name` that will be saved in the sc
 ## /alb removeSchematic \<name\>
 Removes the schematic file `name` from the schematic folder of NewAmazingLuckyBlocks.
 
+## /alb randomblocks \<rad_x\> \<rad_y\> \<rad_z\> \<number_of_blocks\> \<floating_blocks\> [player]
+Places random LuckyBlocks around the player `player`.
+<br>If no player is specified, the player which executes the command will be used instead.
+<br>`rad_x` is the radius along the X axis.
+<br>`rad_y` is the radius along the Y axis.
+<br>`rad_z` is the radius along the Z axis.
+<br>&nbsp;&nbsp;to delimite the area in which LuckyBlocks can be generated.
+<br>`number_of_blocks` is the number of LuckyBlocks that will be generated.
+
+`floating_blocks` is the generation mode.
+<br>&nbsp;&nbsp;It can be `true`, `false` or `force`
+
+#### floating_blocks = true
+Generated LuckyBlocks will be generated and placed in any block in the selected area (including air blocks or existing blocks).
+
+#### floating_blocks = false
+Generated LuckyBlocks will be generated in any block.
+<br>However, they will be moved along the Y-axis to reach a safe location (not floating and not replacing existing blocks).
+<br>If you select this option, there might be a number of LuckyBlocks that will not be placed.
+
+#### floating_blocks = force
+The area is pre-scaned before generating LuckyBlocks to only generate LuckyBlocks in safe locations.
+<br>This method usually places the number of blocks specified in `number_of_blocks`, but it can
+<br>take more time in order to place the LuckyBlocks.
+<br>Besides, this method is really interesting to generate LuckyBlocks in areas where there are lots of air blocks
+<br>and few solid blocks like **SkyWars maps**.
+
 # Permissions
 Every permission in NewAmazingLuckyBlocks starts with `amazinglb`. However, you can modify all of them.
 
