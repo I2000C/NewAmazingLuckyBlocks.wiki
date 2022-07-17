@@ -5,7 +5,7 @@ Every command can be used with `/alb` or `/nalb`. In this wiki section `/alb` wi
 ## /alb
 Shows plugin info (including plugin version)
 
-## /alb help <page>
+## /alb help \<page\>
 Shows the plugin help page `page` (`page` is a number)
 
 ## /alb reload
@@ -26,7 +26,7 @@ Same as the previous command, but with every LuckyBlockType.
 ### /alb give luckytool [player] [amount]
 Same as the previous command, but with the LuckyTool.
 
-### /alb give <item_name> [player] [amount]
+### /alb give \<item_name\> [player] [amount]
 Same as the previous command, but with the item `item_name`.
 This `item_name` can be any wand, object or LuckyBlockType.
 <br>For example: `/alb give hook_bow 5` gives you 5 hook bows
@@ -37,7 +37,7 @@ Opens the world configuration menu to enable or disable Lucky blocks and special
 ### /alb worlds list
 Shows a list with the current enabled/disabled worlds.
 
-### /alb worlds set <world> <state>
+### /alb worlds set \<world\> \<state\>
 Sets the state of the world `world` to `state`. Valid states are `enabled` and `disabled`
 
 # Permissions
