@@ -45,6 +45,7 @@ Permission list:
 * amazinglb.give.objects --> "/alb give objects" permission
 * amazinglb.give.luckyblock --> "/alb give luckyblock" permission
 * amazinglb.give.luckytool --> "/alb give luckytool" permission
+* amazinglb.give.otheritems --> "/alb give <item_name>" permission
 * amazinglb.randomblock --> "/alb randomblock" permission
 * amazinglb.menu --> "/alb menu" and "/alb return" permission
 * amazinglb.tabcompleter --> Permission to use NewAmazingLuckyBlocks TAB completer
