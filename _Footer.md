@@ -1,1 +1,1 @@
-Footer
+Plugin link: [https://www.spigotmc.org/resources/new-amazing-lucky-blocks.62644/](https://www.spigotmc.org/resources/new-amazing-lucky-blocks.62644/)
