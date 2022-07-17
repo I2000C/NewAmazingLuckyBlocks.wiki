@@ -96,7 +96,7 @@ Reopens the previusly opened menu without losing data.
 
 ## /alb getSkull \<skullID\>
 Gives you a head with the texture `skullID`.
-In order to get the `skullID` parameter, go to the HeadTextures section of the Wiki.
+In order to get the `skullID` parameter, go to the [HeadTextures section](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/HeadTextures) of the Wiki.
 
 # Permissions
 Every permission in NewAmazingLuckyBlocks starts with `amazinglb`. However, you can modify all of them.
