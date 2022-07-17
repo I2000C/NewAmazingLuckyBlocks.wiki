@@ -31,7 +31,14 @@ Same as the previous command, but with the item `item_name`.
 This `item_name` can be any wand, object or LuckyBlockType.
 <br>For example: `/alb give hook_bow 5` gives you 5 hook bows
 
+## /alb worlds
+Opens the world configuration menu to enable or disable Lucky blocks and special items in each world.
 
+### /alb worlds list
+Shows a list with the current enabled/disabled worlds.
+
+### /alb worlds set <world> <state>
+Sets the state of the world `world` to `state`. Valid states are `enabled` and `disabled`
 
 # Permissions
 Every permission in NewAmazingLuckyBlocks starts with `amazinglb`. However, you can modify all of them.
