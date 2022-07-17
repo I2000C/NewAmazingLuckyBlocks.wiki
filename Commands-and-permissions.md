@@ -94,6 +94,8 @@ More info in the LuckyBlocks menu section of the wiki.
 ## /alb return
 Reopens the previusly opened menu without losing data.
 
+## /alb getSkull 
+
 # Permissions
 Every permission in NewAmazingLuckyBlocks starts with `amazinglb`. However, you can modify all of them.
 
@@ -112,6 +114,8 @@ Permission list:
 * amazinglb.tabcompleter --> Permission to use NewAmazingLuckyBlocks TAB completer
 * amazinglb.worlds --> Permission to manage NewAmazingLuckyBlocks worlds
 * amazinglb.schematic --> Permission to use schematic commands
+* amazinglb.getskull --> "/alb getSkull" permission
+* amazinglb.clear --> "/alb clear" permission
 * amazinglb.wands.WAND --> Permission for using the wand `WAND`. Can be enabled and disabled. Disabled by default
 * amazingly.objects.OBJECT --> Permission for using the object `OBJECT`. Can be enabled and disabled. Disabled by default
 * amazingly.lucky_tool --> Permission for using the LuckyTool. Can be enabled and disabled. Disabled by default
