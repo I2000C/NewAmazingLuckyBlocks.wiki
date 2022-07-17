@@ -80,6 +80,13 @@ The area is pre-scaned before generating LuckyBlocks to only generate LuckyBlock
 <br>Besides, this method is really interesting to generate LuckyBlocks in areas where there are lots of air blocks
 <br>and few solid blocks like **SkyWars maps**.
 
+## /alb menu
+Opens the LuckyBlocks menu in which you will be able to create your own LuckyBlock types and LuckyBlock outcome packs.
+More info in the LuckyBlocks menu section of the wiki.
+
+## /alb return
+Reopens the previusly opened menu without losing data.
+
 # Permissions
 Every permission in NewAmazingLuckyBlocks starts with `amazinglb`. However, you can modify all of them.
 
