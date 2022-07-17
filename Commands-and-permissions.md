@@ -26,10 +26,10 @@ Same as the previous command, but with every LuckyBlockType.
 ### /alb give luckytool [player] [amount]
 Same as the previous command, but with the LuckyTool.
 
-## /alb give <item_name> [player] [amount]
+### /alb give <item_name> [player] [amount]
 Same as the previous command, but with the item `item_name`.
 This `item_name` can be any wand, object or LuckyBlockType.
-For example: `/alb give hook_bow 5` gives you 5 hook bows
+<br>For example: `/alb give hook_bow 5` gives you 5 hook bows
 
 
 
