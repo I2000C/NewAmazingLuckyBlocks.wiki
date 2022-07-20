@@ -32,3 +32,4 @@ In NewAmazingLuckyBlocks there some special items that are going to be explained
 | Hot potato | Throw it and it will explode in few seconds | <img width=64 height=64 alt=BAKED_POTATO src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/d/d5/Baked_Potato_JE2_BE1.png>
 | Lucky tool | Special tool to use LuckyBlocks with right click | <img width=64 height=64 alt=STICK src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/7a/Stick_JE1_BE1.png>
 
+Images source: https://minecraft.fandom.com/
