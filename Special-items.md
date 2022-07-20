@@ -26,7 +26,7 @@ In NewAmazingLuckyBlocks there some special items that are going to be explained
 | Auto bow | Shoots arrows without charging the bow | <img width=64 height=64 alt=BOW src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/4c/Enchanted_Bow.gif/>
 | Multi bow | Shoots multiple arrows at the same time | <img width=64 height=64 alt=BOW src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/4c/Enchanted_Bow.gif/>
 | Homing bow | Shoots arrows that will chase the nearest entity / player | <img width=64 height=64 alt=BOW src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/4c/Enchanted_Bow.gif/>
-| Hook bow | Shoots an arrow that will be used as a hook | <img width=64 height=64 alt=BOW src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/4c/Enchanted_Bow.gif/>
+| Hook bow | Shoots an arrow that will be used as a hook. <br>You can use _left click_ to cancel the current hook <br>or _right click_ to go flying to the target location<br> | <img width=64 height=64 alt=BOW src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/4c/Enchanted_Bow.gif/>
 | Player tracker | Locates the nearest entity / player around you and shows the distance to it | <img width=64 height=64 alt=COMPASS src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/b/b3/Compass_JE3_BE3.gif>
 | Enderman soup | Gives you a small impulse in the direction you are looking | <img width=64 height=64 alt=RABBIT_STEW src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/0c/Rabbit_Stew_JE3_BE2.png>
 | Hot potato | Throw it and it will explode in few seconds | <img width=64 height=64 alt=BAKED_POTATO src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/d/d5/Baked_Potato_JE2_BE1.png>
