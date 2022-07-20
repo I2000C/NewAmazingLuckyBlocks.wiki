@@ -4,7 +4,7 @@ In NewAmazingLuckyBlocks there some special items that are going to be explained
 
 | Name | Description | Material item | Animated usage example |
 | :--- | :---------- | :-----------: | :--------------------: |
-| Regen wand | Gives you regeneration effect | <img width=64 height=64 alt=RECORD_STAL src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/7e/Music_Disc_Stal_JE1_BE1.png/>
+| Regen wand | Gives you regeneration effect | <img width=64 height=64 alt=RECORD_STAL src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/7e/Music_Disc_Stal_JE1_BE1.png/> | ![regen_wand](https://user-images.githubusercontent.com/29607352/180056356-79038a7d-8c70-4ea4-9474-82c38bbcf012.gif)
 | Invisibility wand | Gives you invisibility effect | <img width=64 height=64 alt=RECORD_MELLOHI src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/46/Music_Disc_Mellohi_JE1_BE1.png/>
 | TNT wand | Throws TNTs | <img width=64 height=64 alt=RECORD_BLOCKS src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/4e/Music_Disc_Blocks_JE1_BE1.png/>
 | Slime wand | Summons slimes and shoots them | <img width=64 height=64 alt=RECORD_CHIRP src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/1/1a/Music_Disc_Chirp_JE1_BE1.png/>
