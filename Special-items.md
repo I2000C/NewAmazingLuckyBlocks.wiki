@@ -30,7 +30,5 @@ In NewAmazingLuckyBlocks there some special items that are going to be explained
 | Player tracker | Locates the nearest entity / player around you and shows the distance to it
 | Enderman soup | Gives you a small impulse in the direction you are looking
 | Hot potato | Throw it and it will explode in few seconds
-
-# Lucky tool
-Special tool to use LuckyBlocks with right click
+| Lucky tool | Special tool to use LuckyBlocks with right click
 
