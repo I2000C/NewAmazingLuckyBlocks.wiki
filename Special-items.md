@@ -12,8 +12,7 @@ Invisibility wand | Gives you invisibility effect | <img width=64 height=64 alt=
 | Lightning wand | Strikes a lightning bolt at the block you are looking | <img width=64 height=64 alt=RECORD_FAR src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/09/Music_Disc_Far_JE1_BE1.png/> | ![lightning_wand](https://user-images.githubusercontent.com/29607352/180061956-33d1d05c-0ba5-4cc6-8dde-a390b22042a8.gif)
 | Shield wand | Generates a shield of blocks around you. Default block is `LEAVES` | <img width=64 height=64 alt=RECORD_STRAD src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/4c/Music_Disc_Strad_JE1_BE1.png/> | ![shield_wand](https://user-images.githubusercontent.com/29607352/180252723-7265b29e-67fd-4770-8e2b-9fb216489dd1.gif)
 | Potion wand |Throws a random potion | <img width=64 height=64 alt=RECORD_11 src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/47/Music_Disc_11_JE1_BE1.png/> | ![potion_wand](https://user-images.githubusercontent.com/29607352/180254077-67bae2d3-5a70-4be0-890a-f6ee30dfc588.gif)
-| Frost path wand | Builds a bridge from your location to the block that you are looking | <img width=64 height=64 alt=RECORD_WAIT src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/d/d8/Music_Disc_Wait_JE1_BE1.png/>
-
+| Frost path wand | Builds a bridge from your location to the block that you are looking | <img width=64 height=64 alt=RECORD_WAIT src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/d/d8/Music_Disc_Wait_JE1_BE1.png/> | ![frost_path_wand](https://user-images.githubusercontent.com/29607352/180257241-51352ff2-3813-43fe-ab59-5845e821db27.gif)
 
 # Objects
 
@@ -33,3 +32,4 @@ Invisibility wand | Gives you invisibility effect | <img width=64 height=64 alt=
 | Lucky tool | Special tool to use LuckyBlocks with right click | <img width=64 height=64 alt=STICK src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/7a/Stick_JE1_BE1.png>
 
 Images source: https://minecraft.fandom.com/
+GIFs source: created with Screen2Gif ([https://www.screentogif.com/](https://www.screentogif.com/))
