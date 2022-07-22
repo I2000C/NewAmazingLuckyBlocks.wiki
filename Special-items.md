@@ -18,7 +18,7 @@ Invisibility wand | Gives you invisibility effect | <img width=64 height=64 alt=
 
 | Name | Description | Material item | Animated usage example |
 | :--- | :---------- | :-----------: | :--------------------: |
-| Dark hole | Generates a 3x3 hole when placed | <img width=64 height=64 alt=BUCKET src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/0d/Bucket_JE1_BE1.png/>
+| Dark hole | Generates a 3x3 hole when placed | <img width=64 height=64 alt=BUCKET src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/0d/Bucket_JE1_BE1.png/> | ![dark_hole](https://user-images.githubusercontent.com/29607352/180475961-7014c94d-b8e5-4ed3-97a5-481ac061e021.gif)
 | Mini volcano | Generates a mini volcano when placed | <img width=64 height=64 alt=LAVA_BUCKET src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/74/Lava_Bucket_JE2_BE2.png/>
 | Ice bow | Its arrows can freeze the water, solidify the lava and extinguish the fire.<br>In addition, it can be used to freeze any entity | <img width=64 height=64 alt=BOW src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/4c/Enchanted_Bow.gif/>
 | Explosive bow | Shoots arrows that will explode when they hit something | <img width=64 height=64 alt=BOW src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/4c/Enchanted_Bow.gif/>
