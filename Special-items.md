@@ -32,4 +32,4 @@ Invisibility wand | Gives you invisibility effect | <img width=64 height=64 alt=
 | Lucky tool | Special tool to use LuckyBlocks with right click | <img width=64 height=64 alt=STICK src=https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/7a/Stick_JE1_BE1.png>
 
 Images source: https://minecraft.fandom.com/
-GIFs source: created with Screen2Gif ([https://www.screentogif.com/](https://www.screentogif.com/))
+<br>GIFs source: created with Screen2Gif ([https://www.screentogif.com/](https://www.screentogif.com/))
