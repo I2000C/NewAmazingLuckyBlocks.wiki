@@ -89,7 +89,7 @@ The area is pre-scaned before generating LuckyBlocks to only generate LuckyBlock
 
 ## /alb menu
 Opens the LuckyBlocks menu in which you will be able to create your own LuckyBlock types and LuckyBlock outcome packs.
-More info in the LuckyBlocks menu section of the wiki.
+More info in the [LuckyBlocks menu section](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/LuckyBlocks-menu) of the wiki.
 
 ## /alb return
 Reopens the previusly opened menu without losing data.
