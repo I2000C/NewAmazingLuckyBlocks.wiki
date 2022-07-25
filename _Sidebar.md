@@ -5,3 +5,6 @@
 * [Head textures](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/HeadTextures)
 * [Special items](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Special-items)
 * [LuckyBlocks menu](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/LuckyBlocks-menu)
+
+# Other
+* [Problems and suggestions](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Problems-and-suggestions)
