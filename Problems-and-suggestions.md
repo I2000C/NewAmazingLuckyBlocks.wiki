@@ -1,0 +1,1 @@
+If you have any problem with the plugin or you have any suggestions, open a new [issue](https://github.com/I2000C/NewAmazingLuckyBlocks/issues)
