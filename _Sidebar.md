@@ -9,5 +9,8 @@
 * [Introduction](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Introduction-to-custom-outcomes-and-lucky-block-types)
 * [LuckyBlocks menu](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/LuckyBlocks-menu)
 
+## Outcome packs
+* [Pack menu](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Pack-menu)
+
 # Other
 * [Problems and suggestions](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Problems-and-suggestions)
