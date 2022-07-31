@@ -11,6 +11,7 @@
 
 ### Outcome packs
 * [Pack menu](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Pack-menu)
+* [Outcome list menu](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Outcome-list-menu)
 
 ### LuckyBlock types
 * LuckyBlock types menu
