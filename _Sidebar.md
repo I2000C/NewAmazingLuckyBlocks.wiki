@@ -6,6 +6,7 @@
 * [Special items](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Special-items)
 
 # Custom outcomes
+* [Introduction](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Introduction-to-custom-outcomes-and-lucky-block-types)
 * [LuckyBlocks menu](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/LuckyBlocks-menu)
 
 # Other
