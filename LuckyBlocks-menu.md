@@ -5,3 +5,8 @@ The opened menu will be like this:
 
 ![main_menu](https://user-images.githubusercontent.com/29607352/182019869-319488a2-8762-451d-811d-d182fa29667f.png)
 
+If you want to manage outcome packs, click on <u>Manage outcome packs</u>.
+<br>If you want to manage lucky block types, click on <u>Manage lucky block types</u>.
+<br>To exit the menu, click on <u>Exit</u>.
+
+NOTE: If you don't know what is an <u>Outcome pack</u> or a <u>LuckyBlock type</u>, go to the [Introduction section](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Introduction-to-custom-outcomes-and-lucky-block-types).
