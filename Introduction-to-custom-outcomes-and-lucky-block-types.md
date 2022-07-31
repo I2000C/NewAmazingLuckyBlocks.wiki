@@ -1,0 +1,31 @@
+# Outcome packs
+In NewAmazingLuckyBlocks, there are things called <u>**OutcomePacks**</u>.
+<br>An outcome pack is a set of <u>**outcomes**</u>.
+<br>Finally, an outcome pack is a list of <u>**rewards**</u>.
+
+Rewards are every event that will occur when you break a LuckyBlock.
+<br>There are the next types of rewards:
+* Item rewards
+* Command rewards
+* Entity rewards
+* EntityTower rewards
+* Firework rewards
+* Sound rewards
+* Structure rewards
+* Block rewards
+* Lightning rewards
+* Dark hole rewards
+* Mini volcano rewards
+* Message rewards
+* Effect rewards
+* Explosion rewards
+* Block replacing sphere rewards
+* Trap rewards
+
+In order to create, edit or remove outcome packs, outcomes or rewards, you need to open the [LuckyBlocks menu](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/LuckyBlocks-menu).
+
+# LuckyBlock types
+In addition to Outcome packs, there are <u>**LuckyBlock types**</u>.
+<br>A LuckyBlock type is a concrete LuckyBlock with its material/texture, name, description, permissions, crafting and outcome packs.
+
+In order to create, edit or remove LuckyBlock types, you need to open the [LuckyBlocks menu](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/LuckyBlocks-menu).
