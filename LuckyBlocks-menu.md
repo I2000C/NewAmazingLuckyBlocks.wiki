@@ -1,5 +1,7 @@
 You can use the **/alb menu** command to open the LuckyBlocks menu.
 <br>NOTE: If you are inside this menu and you close it, you can reopen it without losing data using the **/alb return** command.
+<br>This applies to menus in which you have to type data by chat or pick items from creative mode.
+<br>If you use **/alb return** and the plugin was waiting for introducing data in the chat, that data request will be cancelled and you will be able to use the chat to send messages again.
 
 The opened menu will be like this:
 
