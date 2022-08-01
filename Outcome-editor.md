@@ -12,4 +12,4 @@ If you click on <u>**Back**</u>, you will return to the [outcome list menu](http
 If you click on <u>**Outcome icon**</u>, nothing will happen.
 <br>In order to change the outcome icon, you need to click on an item of your inventory.
 
-Finally, if you click on <u>**Next**</u>, you will go to the rewards list menu.
+Finally, if you click on <u>**Next**</u>, you will go to the [rewards list menu](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Rewards-list).
