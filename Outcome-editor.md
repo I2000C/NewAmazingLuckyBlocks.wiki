@@ -1,4 +1,4 @@
-When you click <u>**Create new outcome**</u> in the previous menu, the next menu will open.
+When you click <u>**Create new outcome**</u> or you click on any outcome in the previous menu, the next menu will open.
 
 ![edit_outcome](https://user-images.githubusercontent.com/29607352/182136156-3ad647cd-73dd-4df1-86ef-cc6cdc075b14.png)
 
