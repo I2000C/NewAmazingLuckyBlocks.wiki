@@ -1,4 +1,5 @@
 When you click <u>**Create new outcome**</u> or you click on any outcome in the previous menu, the next menu will open.
+<br>Note: In case of editing an existing outcome, the title of the menu will be "Edit outcome" instead of "Create new outcome".
 
 ![edit_outcome](https://user-images.githubusercontent.com/29607352/182136156-3ad647cd-73dd-4df1-86ef-cc6cdc075b14.png)
 
