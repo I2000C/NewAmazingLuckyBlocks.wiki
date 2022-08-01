@@ -1,0 +1,14 @@
+In this menu, you can select the type of the new reward.
+
+![rewards_types](https://user-images.githubusercontent.com/29607352/182216505-171ce8f9-27bb-4090-b464-ab44b78a4e21.png)
+
+If you click on <u>**Back**</u>, you will return to the [rewards list menu](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Rewards-list).
+<br>If you click on a reward type, you will go to the specified submenu to create a reward of that type.
+
+Here is a description of each reward type:
+### Item rewards
+Uses an item from creative mode as source. Then, you can edit its amount, name, lore, durability and enchantments.
+<br>Besides, if it's a potion, you can modify its effects, potion color and splash type; if it's a colorable item, you can modify its color and if it's a head, you can change its texture.
+<br>Note1: Colorable items are leather armor items.
+<br>Note2: In order to change the texture correctly when using a head, you need to change its durability to **3** in **legacy minecraft versions** (1.8 to 1.12).
+
