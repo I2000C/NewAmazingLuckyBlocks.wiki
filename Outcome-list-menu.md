@@ -1,4 +1,4 @@
-In this menu, you will see the outcome list of the outcome pack selected in the [pack menu](github.com/I2000C/NewAmazingLuckyBlocks/wiki/Pack-menu).
+In this menu, you will see the outcome list of the outcome pack selected in the [pack menu](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Pack-menu).
 
 ![outcomes_list_menu](https://user-images.githubusercontent.com/29607352/182022658-f4495480-096f-48da-b044-cd3fd577dea9.png)
 
