@@ -14,6 +14,7 @@
 * [Outcome list menu](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Outcome-list-menu)
 * [Outcome editor](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Outcome-editor)
 * [Rewards list](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Rewards-list)
+* [Reward selection menu](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Reward-selection-menu)
 
 ### LuckyBlock types
 * LuckyBlock types menu
