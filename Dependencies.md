@@ -1,4 +1,4 @@
-NewAmazingLuckyBlocks has the following dependencies:
+NewAmazingLuckyBlocks has the following **OPTIONAL** dependencies:
 
 ### World management
 You can download one of these plugins to allow NewAmazingLuckyBlocks detect more worlds (apart from minecraft default worlds).
