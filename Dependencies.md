@@ -9,7 +9,7 @@ You can download one of these plugins to allow NewAmazingLuckyBlocks detect more
 
 ### Schematic management
 You need to install WorldEdit ([https://dev.bukkit.org/projects/worldedit](https://dev.bukkit.org/projects/worldedit)),
-<br>to use the shematic features of NewAmazingLuckyBlocks, such as the [schematic commands](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Commands-and-permissions#alb-loadschematic-name) or the structure rewards.
+<br>to use the shematic features of NewAmazingLuckyBlocks, such as the [schematic commands](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Commands-and-permissions#alb-loadschematic-name) or the [structure rewards](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Reward-selection-menu#structure-rewards).
 <br>If you don't install it, NewAmazingLuckyBlocks will work, but these features will be disabled.
 
 #### Installation
