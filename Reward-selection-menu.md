@@ -12,3 +12,7 @@ Uses an item from creative mode as source. Then, you can edit its amount, name, 
 <br>Note1: Colorable items are leather armor items.
 <br>Note2: In order to change the texture correctly when using a head, you need to change its durability to **3** in **legacy minecraft versions** (1.8 to 1.12).
 
+Example with a diamond sword with custom name and enchantments:
+
+![item_reward](https://user-images.githubusercontent.com/29607352/182363812-1cee47d0-a08d-4618-9cb1-51a356f20fae.gif)
+
