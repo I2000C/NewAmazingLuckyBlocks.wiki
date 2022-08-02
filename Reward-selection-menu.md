@@ -152,4 +152,25 @@ Example with power=4, generate_fire=true and break_blocks=false:
 
 ![explosion_reward](https://user-images.githubusercontent.com/29607352/182410317-ccbcba15-3e84-45fb-b818-6d24c9f8f1bf.gif)
 
+### Block Replacing Sphere (BRS) rewards
+Generates a sphere that will replace any solid / liquid block by blocks in a list.
+<br>You can modify the list of materials,
+<br>the min radius, the max radius,
+<br>the ticks between layers,
+<br>wether or not replace liquid blocks and
+<br>use the LuckyBlock location or the player location as source location.
+<br>Note: to add materials to the list, you need to left-click on them in your inventory.
+<br>You can add a material any number of times.
+<br>To remove it from the list, right-click on it.
+
+Example with sphere materials list=[COAL_OREx1, DIAMOND_OREx1, EMERALD_OREx1, GOLD_OREx1, IRON_OREx1, LAPIS_OREx1, REDSTONE_OREx1],
+<br>replace_liquids=false,
+<br>min_radius=0,
+<br>max_radius=6 and
+<br>ticks_between_layers=5:
+
+![block_replacing_sphere_reward](https://user-images.githubusercontent.com/29607352/182423701-39421aa5-1d51-4324-b23a-8623fa430d6a.gif)
+
+
+
 [Go to top of page](#)
