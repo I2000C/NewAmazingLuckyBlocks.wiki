@@ -56,4 +56,6 @@ Example with 2 fireworks, power=1, trail=true, flicker=true, type=BALL_LARGE,
 
 ![firework_reward](https://user-images.githubusercontent.com/29607352/182375521-8b035a5c-5eb2-4c90-aa1d-286e594e9b64.gif)
 
-
+### Sound rewards
+Plays a concrete sound to the player with certain volume and pitch.
+There is no example of this reward due to obvious reasons.
