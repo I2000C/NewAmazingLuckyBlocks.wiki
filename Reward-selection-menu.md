@@ -84,4 +84,11 @@ Example with a falling obsidian block placed 2 blocks above the LuckyBlock:
 
 ![block_reward](https://user-images.githubusercontent.com/29607352/182395235-d369fc0c-065d-4597-a62c-ceaa84f591ff.gif)
 
+### Lightning rewards
+Strikes a lightning around the LuckyBlock (or the player) with a concrete offset.
+<br>You can specify if it will cause or not damage to nearby entities.
+
+Example using the location of the LuckyBlock with an offset of 0 and without causing damage:
+
+![lightning_reward](https://user-images.githubusercontent.com/29607352/182396703-2948dab0-b2f0-41f8-a8a4-472c36228a84.gif)
 
