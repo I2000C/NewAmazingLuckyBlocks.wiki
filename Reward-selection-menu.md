@@ -92,3 +92,14 @@ Example using the location of the LuckyBlock with an offset of 0 and without cau
 
 ![lightning_reward](https://user-images.githubusercontent.com/29607352/182396703-2948dab0-b2f0-41f8-a8a4-472c36228a84.gif)
 
+### Dark hole rewards
+Generates a hole in the ground.
+<br>You can modify the depth, radius and ticks between each hole layer.
+<br>Besides you can choose if the hole squared or not.
+<br>Note: You can choose **unlimited depth** by changing depth to a negative number.
+<br>When choosing unlimited depth, the hole will stop at coordinate Y=0.
+
+Example with a dark hole with depth=10, radius=2.0, ticks_between_blocks=5 and squared=false:
+
+![dark_hole_reward](https://user-images.githubusercontent.com/29607352/182398324-5314e0b4-465c-4ea1-94d0-b3580eb6151f.gif)
+
