@@ -125,8 +125,9 @@ Sends a message to the player.
 <br>Note1: The subtitle is only used when the message type is **TITLE**.
 <br>Note2: You can use the same placeholders than in command rewards.
 
-Example with title="&eHi %player%", subtitle="&6you are in %x% %y% %z%"
-<br>and message_type=TITLE:
+Example with title="&eHi %player%",
+<br>subtitle="&6you are in %x% %y% %z%" and
+<br>message_type=TITLE:
 
 ![message_reward](https://user-images.githubusercontent.com/29607352/182405536-18687c4f-4751-4f89-9a0f-2fbd6ecdc504.gif)
 
