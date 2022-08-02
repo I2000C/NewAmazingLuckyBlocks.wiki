@@ -26,4 +26,14 @@ Example with the command `/say Player %player% [%x% %y% %z%] broke a LuckyBlock 
 
 ![command_reward](https://user-images.githubusercontent.com/29607352/182365724-85b971df-0584-490c-aeb8-4365913f1e38.gif)
 
+### Entity rewards
+Summons an entity with optional custom name, effects, equipment and offset.
+
+Example with a skeleton called **Custom skeleton**,
+<br>with full diamond armor (including diamond sword),
+<br>with speed 5 effect and with an offset of [0, 2, 0].
+<br>Besides its helmet will be a pumpkin block.
+
+![entity_reward](https://user-images.githubusercontent.com/29607352/182369699-b806882b-edc8-4bd7-84fc-781383eeeb3b.gif)
+
 
