@@ -58,4 +58,21 @@ Example with 2 fireworks, power=1, trail=true, flicker=true, type=BALL_LARGE,
 
 ### Sound rewards
 Plays a concrete sound to the player with certain volume and pitch.
-There is no example of this reward due to obvious reasons.
+<br>There is no example of this reward due to obvious reasons.
+
+### Structure rewards
+Pastes a schematic file at the location of the player (or the LuckyBlock).
+<br>You can choose wether or not replace existing blocks
+<br>and wether or not place the air blocks of the shematic.
+<br>Note1: You need WorldEdit to use this reward type. More info in [Shematic management](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Dependencies#schematic-management)
+<br>Note2: In minecraft legacy versions (1.8 to 1.12) the schematic files have the _.schematic_ extension.
+<br>In minecraft no-legacy versions (1.13 or above) the schematic files have the _.schem_ extension.
+<br>Moreover, you can use _.schematic_ files in minecraft no-legacy, but you can't use _.schem_ files in minecraft legacy versions.
+
+Example with a file called "pyramid.schematic"
+<br>without placing air blocks,
+<br>without replacing existing blocks
+<br>and using the location of the lucky block:
+
+![structure_reward](https://user-images.githubusercontent.com/29607352/182393082-10603db8-1d1d-4359-a29e-dbf62da67dfb.gif)
+
