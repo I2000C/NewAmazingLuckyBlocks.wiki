@@ -8,6 +8,7 @@ If you click on <u>**Create new reward**</u>, you will be able to create a new r
 <br>If you click on <u>**Configure delay of Rewards**</u> and then, you click on a reward, you will be able to edit its delay.
 <br>Reward delay is the delay (in ticks) from the time the LuckyBlock is broken until the reward starts.
 <br>If you click on <u>**Delete rewards**</u> and then you click on a reward, you will delete it from the current outcome.
+<br>Note that in order to delete entity rewards, their respective entity tower rewards **must be deleted first**.
 <br>If you click on <u>**Test rewards**</u> and then you click on a reward, the menu will close and you will enter in the test mode with that reward.
 <br>In this mode, every block that you break will behave as a LuckyBlock that has one outcome with that reward.
 <br>To return to the menu, use **/alb return**.
