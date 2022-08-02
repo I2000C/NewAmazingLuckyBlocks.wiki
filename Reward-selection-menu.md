@@ -36,4 +36,12 @@ Example with a skeleton called **Custom skeleton**,
 
 ![entity_reward](https://user-images.githubusercontent.com/29607352/182369699-b806882b-edc8-4bd7-84fc-781383eeeb3b.gif)
 
+### Entity tower rewards
+Summons a tower of entities.
+These entities must exist as **Entity Rewards**.
+<br>You can clone entity rewards in the [rewards list menu](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Rewards-list) to create lots of entities in few seconds.
+
+Example with 3 custom skeletons of the previous example:
+
+![entity_tower_reward](https://user-images.githubusercontent.com/29607352/182372921-a4c998f0-ea9b-4e53-8314-b34ae2e64614.gif)
 
