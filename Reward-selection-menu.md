@@ -118,4 +118,16 @@ Example with height=4, ticks_between_blocks=20,
 
 ![mini_volcano_reward](https://user-images.githubusercontent.com/29607352/182403479-e6ed0132-cf1d-49c4-b534-30a2cfe0c6a0.gif)
 
+### Message rewards
+Sends a message to the player.
+<br>You can select the title and the subtitle of the message.
+<br>Besides, you can select the message type: TITLE, ACTION_BAR or CHAT.
+<br>Note1: The subtitle is only used when the message type is **TITLE**.
+<br>Note2: You can use the same placeholders than in command rewards.
+
+Example with title="&eHi %player%", subtitle="&6you are in %x% %y% %z%"
+<br>and message_type=TITLE:
+
+![message_reward](https://user-images.githubusercontent.com/29607352/182405536-18687c4f-4751-4f89-9a0f-2fbd6ecdc504.gif)
+
 
