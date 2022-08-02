@@ -17,7 +17,7 @@
 * [Reward selection menu](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Reward-selection-menu)
 
 ### LuckyBlock types
-* LuckyBlock types menu
+* [LuckyBlock types menu](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/LuckyBlock-types-menu)
 
 # Other
 * [Problems and suggestions](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Problems-and-suggestions)
