@@ -135,11 +135,20 @@ Example with title="&eHi %player%",
 Gives certain effect to player.
 <br>You can choose a potion effect or **CLEAR_EFFECTS**.
 <br>If you choose a potion effect, you can modify its duration, amplifier,
-<br>wether or not it is ambient or not and wether or not to show particles.
+<br>wether or not it is ambient and wether or not to show particles.
 <br>If you choose **CLEAR_EFFECTS**, all active potion effects of the player will be removed.
 <br>Note: The field _is_ambient_ "Makes potion effect produce more, translucent, particles." according to the [spigot javadoc](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffect.html#isAmbient()).
 
 Example with the potion effect **SPEED**, duration=30s, is_ambient=false and show_particles=true:
 
 ![effect_reward](https://user-images.githubusercontent.com/29607352/182408941-755cc033-7ed6-473a-93e2-668b1d4b3b32.gif)
+
+### Explosion rewards
+Generates an explosion at the location of the LuckyBlock.
+<br>You can choose the explosion power (4 is regular TNT),
+<br>wether or not generate fire and wether or not break blocks.
+
+Example with power=4, generate_fire=true and break_blocks=false:
+
+![explosion_reward](https://user-images.githubusercontent.com/29607352/182410317-ccbcba15-3e84-45fb-b818-6d24c9f8f1bf.gif)
 
