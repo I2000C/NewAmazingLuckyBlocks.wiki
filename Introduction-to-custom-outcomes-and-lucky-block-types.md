@@ -27,5 +27,11 @@ In order to create, edit or remove outcome packs, outcomes or rewards, you need 
 # LuckyBlock types
 In addition to Outcome packs, there are <u>**LuckyBlock types**</u>.
 <br>A LuckyBlock type is a concrete LuckyBlock with its material/texture, name, description, permissions, crafting and outcome packs.
+<br>The last one is the list of every outcome pack of the LuckyBlock type.
+
+When you break a LuckyBlock, the plugin searchs the LuckyBlock type associated to it.
+<br>Then chooses an outcome pack from its outcome pack list based in their probabilities.
+<br>Finally, from the selected outcome pack, it selects an outcome (again using their probabilities).
+<br>These outcome is the outcome that will be executed.
 
 In order to create, edit or remove LuckyBlock types, you need to open the [LuckyBlocks menu](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/LuckyBlocks-menu).
