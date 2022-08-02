@@ -16,3 +16,14 @@ Example with a diamond sword with custom name and enchantments:
 
 ![item_reward](https://user-images.githubusercontent.com/29607352/182363812-1cee47d0-a08d-4618-9cb1-51a356f20fae.gif)
 
+### Command rewards
+Executes a command from the player or from the Console.
+<br>When you write the command, it shouldn't contain the first '/'.
+<br>You can use %player% to use player's name,
+<br>%x% %y% %z% to use its coordinates or %bx% %by% %bz% to use the coordinates of the LuckyBlock.
+
+Example with the command `/say Player %player% [%x% %y% %z%] broke a LuckyBlock in [%bx% %by% %bz%]` executed from Console:
+
+![command_reward](https://user-images.githubusercontent.com/29607352/182365724-85b971df-0584-490c-aeb8-4365913f1e38.gif)
+
+
