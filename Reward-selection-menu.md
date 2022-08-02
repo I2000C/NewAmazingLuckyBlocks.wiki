@@ -45,3 +45,15 @@ Example with 3 custom skeletons of the previous example:
 
 ![entity_tower_reward](https://user-images.githubusercontent.com/29607352/182372921-a4c998f0-ea9b-4e53-8314-b34ae2e64614.gif)
 
+### Firework rewards
+Spawns a number of fireworks with certain power,
+<br>with (or without) trail, with (or without) flicker
+<br>with a concrete firework type,
+<br>with custom primary colors and custom fade colors.
+
+Example with 2 fireworks, power=1, trail=true, flicker=true, type=BALL_LARGE,
+<br>color_list=[0x33CC33 (light green), 0x009999 (cyan)] and fade_color_list=[0xFF0000 (red), 0x00FFFF (yellow)]:
+
+![firework_reward](https://user-images.githubusercontent.com/29607352/182375521-8b035a5c-5eb2-4c90-aa1d-286e594e9b64.gif)
+
+
