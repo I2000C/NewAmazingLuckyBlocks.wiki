@@ -76,3 +76,12 @@ Example with a file called "pyramid.schematic"
 
 ![structure_reward](https://user-images.githubusercontent.com/29607352/182393082-10603db8-1d1d-4359-a29e-dbf62da67dfb.gif)
 
+### Block rewards
+Places a block of certain material around the LuckyBlock (or the player) with a concrete offset.
+<br>You can specify if the block will be a falling block or not.
+
+Example with a falling obsidian block placed 2 blocks above the LuckyBlock:
+
+![block_reward](https://user-images.githubusercontent.com/29607352/182395235-d369fc0c-065d-4597-a62c-ceaa84f591ff.gif)
+
+
