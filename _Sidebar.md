@@ -18,7 +18,7 @@
 
 ### LuckyBlock types
 * [LuckyBlock types menu](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/LuckyBlock-types-menu)
-* [LuckyBlock types editor](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/LuckyBlock-types-editor-menu)
+* [LuckyBlock types editor](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/LuckyBlock-types-editor)
 
 # Other
 * [Problems and suggestions](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Problems-and-suggestions)
