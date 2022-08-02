@@ -152,3 +152,4 @@ Example with power=4, generate_fire=true and break_blocks=false:
 
 ![explosion_reward](https://user-images.githubusercontent.com/29607352/182410317-ccbcba15-3e84-45fb-b818-6d24c9f8f1bf.gif)
 
+[Go to top of page](#)
