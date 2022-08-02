@@ -171,6 +171,16 @@ Example with sphere materials list=[COAL_OREx1, DIAMOND_OREx1, EMERALD_OREx1, GO
 
 ![block_replacing_sphere_reward](https://user-images.githubusercontent.com/29607352/182423701-39421aa5-1d51-4324-b23a-8623fa430d6a.gif)
 
+### Trap rewards
+Creates a pressure plate that when a player activates it, it will execute a concrete outcome.
+<br>You can choose the pressure plate material,
+<br>the pressure plate item name and
+<br>the outcome to execute.
 
+Example with pressure_plate_material=STONE_PLATE,
+<br>name="&8Dark hole trap" and
+<br>trap_outcome=default_pack.yml/50:
+
+![trap_reward](https://user-images.githubusercontent.com/29607352/182428576-ba488aa7-661c-4ad8-8ea3-5d3acffe1b22.gif)
 
 [Go to top of page](#)
