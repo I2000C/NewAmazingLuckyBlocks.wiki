@@ -103,3 +103,19 @@ Example with a dark hole with depth=10, radius=2.0, ticks_between_blocks=5 and s
 
 ![dark_hole_reward](https://user-images.githubusercontent.com/29607352/182398324-5314e0b4-465c-4ea1-94d0-b3580eb6151f.gif)
 
+### Mini volcano rewards
+Generates a mini volcano on the ground.
+<br>You can modify the height, the ticks between each volcano layer,
+<br>the base material, the lava material,
+<br>wether it is squared or not and wether or not to throw blocks.
+<br>Note1: lava material can only be lava or water.
+<br>Note2: If throw_blocks is true, the mini volcano will throw netherrack falling blocks
+<br>that will convert into lava material when they touch the ground.
+
+Example with height=4, ticks_between_blocks=20,
+<br>base_material=ICE, lava_material=LAVA,
+<br>squared=false, throw_blocks=false:
+
+![mini_volcano_reward](https://user-images.githubusercontent.com/29607352/182403479-e6ed0132-cf1d-49c4-b534-30a2cfe0c6a0.gif)
+
+
