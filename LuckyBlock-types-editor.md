@@ -38,4 +38,4 @@ In order to select a custom crafting for the LuckyBlock type,
 ### Pack management
 
 If you want modify the outcome pack list of the current LuckyBlock type, you need to click on <u>**Current pack list**</u>.
-<br>After clicking on it, the current packs menu will open.
+<br>After clicking on it, the [current packs menu](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Current-packs-menu) will open.
