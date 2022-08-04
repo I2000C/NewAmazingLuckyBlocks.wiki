@@ -23,7 +23,7 @@ Gives every wand to the player `player` with `amount` units of each one.
 Same as the previous command, but with every object.
 
 ### /alb give luckyblocks [player] [amount]
-Same as the previous command, but with every LuckyBlockType.
+Same as the previous command, but with every [LuckyBlock type](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Introduction-to-custom-outcomes-and-lucky-block-types#luckyblock-types).
 
 ### /alb give luckytool [player] [amount]
 Same as the previous command, but with the LuckyTool.
@@ -31,7 +31,8 @@ Same as the previous command, but with the LuckyTool.
 ### /alb give \<item_name\> [player] [amount]
 Same as the previous command, but with the item `item_name`.
 This `item_name` can be any wand, object or LuckyBlockType.
-<br>For example: `/alb give hook_bow 5` gives you 5 hook bows
+<br>For example: `/alb give hook_bow 5` gives you 5 hook bows.
+<br>This can also be used to give concrete LuckyBlock types using their [identifier](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/LuckyBlock-types-editor).
 
 ## /alb worlds
 Opens the world configuration menu to enable or disable Lucky blocks and special items in each world.
