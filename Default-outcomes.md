@@ -1,3 +1,5 @@
+**These are the outcomes of the default_pack.yml outcome pack:**
+
 0. Diamond sword + firework effect
 1. 32 emerald + villager tower
 2. Stone pickaxe, axe and spade
