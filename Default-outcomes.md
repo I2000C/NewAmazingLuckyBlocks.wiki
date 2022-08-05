@@ -35,8 +35,8 @@
 32. Stone sword with sharpness II enchantment
 33. It generates a diamond ore block
 34. ShieldWand (It generates a 5x5x4 block shield that will protect you)
-35. DarkHole (It generates a 3x3xA hole) [The parameter 'A' is the depth of the hole and can be customized in the configuration].
-36. MiniVolcano (It generates a 3x3x3 block volcano)
+35. DarkHole object (It generates a 3x3xA hole) [The parameter 'A' is the depth of the hole and can be customized in the configuration].
+36. MiniVolcano object (It generates a 3x3x3 block volcano)
 37. ObsidianBlock rain (It generates a obsidian block rain above you)
 38. IceBow (It freezes any entity that you shoot at)
 39. PotionWand (It throws potions depending on probabilities)
