@@ -22,6 +22,8 @@ Rewards are every event that will occur when you break a LuckyBlock.
 * Block replacing sphere rewards
 * Trap rewards
 
+A description of each reward type can be found [here](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Reward-selection-menu).
+
 In order to create, edit or remove outcome packs, outcomes or rewards, you need to open the [LuckyBlocks menu](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/LuckyBlocks-menu).
 
 # LuckyBlock types
