@@ -1,6 +1,6 @@
 ## Description
 
-In NewAmazingLuckyBlocks there are 2 outcome packs by default: `default_pack` (52 outcomes) and `example_pack` (57 outcomes).
+In NewAmazingLuckyBlocks there are 2 outcome packs by default: `default_pack` (52 outcomes) and `example_pack` (5 outcomes).
 <br>If these packs are too few for you, then you can download an expansion pack.
 
 For the moment, there are 2 expansion_packs: `expansion_pack_A` and `expansion_pack_B`.
