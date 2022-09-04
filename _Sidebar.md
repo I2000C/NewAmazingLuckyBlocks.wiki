@@ -8,6 +8,7 @@
 # Custom outcomes
 * [Introduction](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Introduction-to-custom-outcomes-and-lucky-block-types)
 * [Default outcomes](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Default-outcomes)
+* [Expansion packs](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Expansion-packs)
 * [LuckyBlocks menu](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/LuckyBlocks-menu)
 
 ### Outcome packs
