@@ -2,4 +2,7 @@
 
 Welcome to the NewAmazingLuckyBlocks wiki!
 
-Here you can learn how to use the plugin and all of its features properly
+Here you can learn how to use the plugin and all of its features properly.
+<br>In the sidebar you have some help sections about the plugin.
+
+You can also join the Discord server of NewAmazingLuckyBlocks: [https://discord.gg/fXSSTvAqfh](https://discord.gg/fXSSTvAqfh)
