@@ -15,5 +15,5 @@ The difference between them is that while `expansion_pack_A` contains only 2 Luc
 ## Download
 
 You should only download one pack in order to avoid conflicts.
-<br>In order to download the expansion packs, you need to go to the Discord server of NewAmazingLuckyBlocks and go to the `#➕expansion-packs` channel.
+<br>In order to download the expansion packs, you need to go to the [Discord server of NewAmazingLuckyBlocks](https://discord.gg/fXSSTvAqfh) and go to the `#➕expansion-packs` channel.
 <br>There you will find them.
