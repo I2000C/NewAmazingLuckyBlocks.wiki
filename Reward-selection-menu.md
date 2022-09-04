@@ -1,6 +1,6 @@
 In this menu, you can select the type of the new reward.
 
-![rewards_types](https://user-images.githubusercontent.com/29607352/182216505-171ce8f9-27bb-4090-b464-ab44b78a4e21.png)
+![rewards_types](https://user-images.githubusercontent.com/29607352/188323114-8108ae93-f4b4-4b0d-8161-47e271c4ab31.png)
 
 If you click on <u>**Back**</u>, you will return to the [rewards list menu](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Rewards-list).
 <br>If you click on a reward type, you will go to the specified submenu to create a reward of that type.
@@ -182,5 +182,24 @@ Example with pressure_plate_material=STONE_PLATE,
 <br>trap_outcome=default_pack.yml/50:
 
 ![trap_reward](https://user-images.githubusercontent.com/29607352/182428576-ba488aa7-661c-4ad8-8ea3-5d3acffe1b22.gif)
+
+### Teleport rewards
+Teleports the player to a certain location.
+<br>This location can be relative to Player, relative to LuckyBlock or absolute.
+<br>In case of absolute location, you can configure the target world.
+
+Example with a location above 10 blocks from the LuckyBlock location:
+
+![teleport_reward](https://user-images.githubusercontent.com/29607352/188323426-79bcead2-45a7-47d7-911b-bb3896e46676.gif)
+
+
+### SquidExplosion rewards
+Spawns a squid that will explode in few seconds.
+<br>When it explodes, it will give nearby entities custom potion effects.
+
+Example with 5 seconds, radius=5 and effects=BLINDNESS with duration 5 and amplifier 10:
+
+![squid_explosion_reward](https://user-images.githubusercontent.com/29607352/188324053-dc1cfdb6-9115-48dc-997a-8e282e1d6393.gif)
+
 
 [Go to top of page](#)
