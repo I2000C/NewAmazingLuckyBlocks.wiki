@@ -36,10 +36,12 @@ This `item_name` can be any wand, object or LuckyBlockType.
 
 ## /alb worlds
 Opens the world configuration menu to enable or disable Lucky blocks and special items in each world.
-![worlds_menu](https://user-images.githubusercontent.com/29607352/184333049-9ecebdb6-7737-421f-bd60-7928063b5e50.png)
+![worlds_menu](https://user-images.githubusercontent.com/29607352/188324360-28324487-7256-4143-801e-bbae95fd09ee.png)
 <br>You can click on a world to enable / disable it.
 <br>If you click on <u>**Set all worlds to ENABLED**</u>, all worlds will be marked as _ENABLED_.
 <br>If you click on <u>**Set all worlds to DISABLED**</u>, all worlds will be marked as _DISABLED_.
+<br>If you click on <u>**Toggle all worlds**</u>, all worlds will be toggle
+<br>(enabled worlds will be _DISABLED_ and disabled worlds will be _ENABLED_).
 <br>If you click on <u>**Save and exit**</u>, all changes will be saved and the menu will close.
 <br>If you click on <u>**Exit**</u>, the menu will close without saving data.
 
@@ -48,6 +50,9 @@ Shows a list with the current enabled/disabled worlds.
 
 ### /alb worlds set \<world\> \<state\>
 Sets the state of the world `world` to `state`. Valid states are `enabled` and `disabled`
+
+### /alb worlds toggle \<world\>
+Toggles the state of the world `world`. If it was _ENABLED_, sets it to _DISABLED_ and vice versa.
 
 ## /alb clear
 Removes all placed LuckyBlocks.
