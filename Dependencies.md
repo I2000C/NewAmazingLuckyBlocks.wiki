@@ -1,11 +1,7 @@
 NewAmazingLuckyBlocks has the following **OPTIONAL** dependencies:
 
 ### World management
-You can download one of these plugins to allow NewAmazingLuckyBlocks detect more worlds (apart from minecraft default worlds).
-<br>If you need compatibility with `insert world management plugin here`, open a new [issue](https://github.com/I2000C/NewAmazingLuckyBlocks/issues).
-
-* Multiverse-Core ([https://www.spigotmc.org/resources/multiverse-core.390/](https://www.spigotmc.org/resources/multiverse-core.390/))
-* WorldMania ([https://www.spigotmc.org/resources/worldmania-worldmanagment-gui-based-1-8-8-1-16x.83764/](https://www.spigotmc.org/resources/worldmania-worldmanagment-gui-based-1-8-8-1-16x.83764/))
+You can use the world management plugin that you want (or none at all) since NewAmazingLuckyBlocks loads all worlds after the server has been fully loaded.
 
 ### Schematic management
 You need to install WorldEdit ([https://dev.bukkit.org/projects/worldedit](https://dev.bukkit.org/projects/worldedit)),
