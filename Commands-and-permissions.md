@@ -72,11 +72,14 @@ Opens the world configuration menu to enable or disable Lucky blocks and special
 ### /alb worlds list
 Shows a list with the current enabled/disabled worlds.
 
-### /alb worlds set \<world\> \<state\>
-Sets the state of the world `world` to `state`. Valid states are `enabled` and `disabled`
+### /alb worlds add \<world\>
+Adds the world `world` to the worlds list
 
-### /alb worlds toggle \<world\>
-Toggles the state of the world `world`. If it was _ENABLED_, sets it to _DISABLED_ and vice versa.
+### /alb worlds delete \<world\>
+Deletes the world `world` from the worlds list
+
+### /alb worlds changeListMode
+Changes the list mode of the worlds list between DISABLED, WHITELIST and BLACKLIST.
 
 ## /alb clear
 Removes all placed LuckyBlocks.
