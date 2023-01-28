@@ -54,14 +54,20 @@ Same as [/alb take all](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Com
 
 ## /alb worlds
 Opens the world configuration menu to enable or disable Lucky blocks and special items in each world.
-![worlds_menu](https://user-images.githubusercontent.com/29607352/188324360-28324487-7256-4143-801e-bbae95fd09ee.png)
-<br>You can click on a world to enable / disable it.
-<br>If you click on <u>**Set all worlds to ENABLED**</u>, all worlds will be marked as _ENABLED_.
-<br>If you click on <u>**Set all worlds to DISABLED**</u>, all worlds will be marked as _DISABLED_.
-<br>If you click on <u>**Toggle all worlds**</u>, all worlds will be toggle
-<br>(enabled worlds will be _DISABLED_ and disabled worlds will be _ENABLED_).
-<br>If you click on <u>**Save and exit**</u>, all changes will be saved and the menu will close.
-<br>If you click on <u>**Exit**</u>, the menu will close without saving data.
+<br>![worlds_menu](https://user-images.githubusercontent.com/29607352/215266689-708c1bcf-ad15-4edc-a638-eaa1f480ba4d.png)
+
+<br>You can click on a world to add/remove it to/from the worlds list.
+<br>If you click on <u>**Add all worlds to the list**</u>, all worlds will be added to the worlds list.
+<br>If you click on <u>**Remove all worlds from the list**</u>, all worlds will removed from the worlds list.
+<br>If you click on <u>**Toggle all worlds**</u>, all worlds will be toggled
+<br>(worlds in the list will be removed and worlds that aren't in the list will be added to it).
+<br>If you click on <u>**Current list mode**</u>, you will change the list mode of the worlds list.
+<br>There are 3 modes: DISABLED, WHITELIST and BLACKLIST:
+<br>![worlds_menu_disabled](https://user-images.githubusercontent.com/29607352/215267019-82c469b4-328d-4dce-9ae2-0135b85bf2c9.png)
+<br>![worlds_menu_whitelist](https://user-images.githubusercontent.com/29607352/215267021-77394c99-61c9-467b-83ad-9726cc1c609e.png)
+<br>![worlds_menu_blacklist](https://user-images.githubusercontent.com/29607352/215267026-0919c201-9b03-4135-bb77-f3658ce03b44.png)
+<br>If you click on <u>**Exit**</u>, the menu will close.
+<br>NOTE: All changes in this menu are saved automatically.
 
 ### /alb worlds list
 Shows a list with the current enabled/disabled worlds.
