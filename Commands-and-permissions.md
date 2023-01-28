@@ -34,6 +34,24 @@ This `item_name` can be any wand, object or LuckyBlockType.
 <br>For example: `/alb give hook_bow 5` gives you 5 hook bows.
 <br>This can also be used to give concrete LuckyBlock types using their [identifier](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/LuckyBlock-types-editor).
 
+## /alb take
+Removes the items that [/alb give](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Commands-and-permissions#alb-give) gives
+
+### /alb take all [player] [amount]
+Removes _amount_ of NALB SpecialItems from player's inventory.
+
+### /alb take wands [player] [amount]
+Same as [/alb take all](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Commands-and-permissions/_edit#alb-take-all-player-amount) but with wands only.
+
+### /alb take objects [player] [amount]
+Same as [/alb take all](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Commands-and-permissions/_edit#alb-take-all-player-amount) but with objects only.
+
+### /alb take luckyblocks [player] [amount]
+Same as [/alb take all](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Commands-and-permissions/_edit#alb-take-all-player-amount) but with LuckyBlocks only.
+
+### /alb take <special_item> [player] [amount]
+Same as [/alb take all](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Commands-and-permissions/_edit#alb-take-all-player-amount) but with the SpecialItem <special_item> only.
+
 ## /alb worlds
 Opens the world configuration menu to enable or disable Lucky blocks and special items in each world.
 ![worlds_menu](https://user-images.githubusercontent.com/29607352/188324360-28324487-7256-4143-801e-bbae95fd09ee.png)
