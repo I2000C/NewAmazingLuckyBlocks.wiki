@@ -52,6 +52,11 @@ Same as [/alb take all](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Com
 ### /alb take <special_item> [player] [amount]
 Same as [/alb take all](https://github.com/I2000C/NewAmazingLuckyBlocks/wiki/Commands-and-permissions/_edit#alb-take-all-player-amount) but with the SpecialItem <special_item> only.
 
+## /alb luckyEvent [luckyBlockType] [player]
+Executes a LuckyBlock event at a Player's location as if a LuckyBlock was broken by the specified player.
+<br>If no lLuckyBlock type is specified, a random one will be chosen.
+<br>If no player is selected, the LuckyBlock event will occur at your location.
+
 ## /alb worlds
 Opens the world configuration menu to enable or disable Lucky blocks and special items in each world.
 <br>![worlds_menu](https://user-images.githubusercontent.com/29607352/215266689-708c1bcf-ad15-4edc-a638-eaa1f480ba4d.png)
@@ -150,6 +155,7 @@ Permission list:
 * amazinglb.give.luckyblock --> "/alb give luckyblock" permission
 * amazinglb.give.luckytool --> "/alb give luckytool" permission
 * amazinglb.give.otheritems --> "/alb give <item_name>" permission
+* Commands.LuckyEvent-permission --> "/alb luckyEvent" permission
 * amazinglb.randomblock --> "/alb randomblock" permission
 * amazinglb.menu --> "/alb menu" and "/alb return" permission
 * amazinglb.tabcompleter --> Permission to use NewAmazingLuckyBlocks TAB completer
